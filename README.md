@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f766e,100:22c55e&height=200&section=header&text=ABDUQODIR%20FOTIH&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="ABDUQODIR FOTIH" width="100%" />
+
 <div align="center">
 
 # Hi, I'm Abduqodir 👋
